@@ -221,6 +221,8 @@ dialog[open] { animation: rise .18s ease-out; }
 .landing-points b { display: block; color: var(--ink); margin-bottom: 2px; }
 .btn.link.inline { padding: 0; font-size: inherit; color: var(--accent); }
 body.show-landing .tabs, body.show-landing main, body.show-landing #banners { display: none; }
+/* Forsiden har ingen fanelinje nederst, så den trenger ikke plass til den */
+body.show-landing .wrap { padding-bottom: calc(16px + env(safe-area-inset-bottom, 0px)); }
 
 /* Gjenta vakt */
 .repeat { display: grid; gap: 12px; }
