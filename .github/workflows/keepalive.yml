@@ -29,3 +29,11 @@ jobs:
             console.log(res.status, text);
             if (!res.ok) { console.error('Databasen svarte ikke som forventet. Sjekk om prosjektet er satt på pause i Supabase.'); process.exit(1); }
           "
+  hold-i-gang:
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - run: gh workflow enable keepalive.yml --repo ${{ github.repository }}
+        env:
+          GH_TOKEN: ${{ github.token }}
