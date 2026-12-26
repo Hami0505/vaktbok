@@ -14,7 +14,7 @@ jobs:
 
   # Grensesnittet i Chromium: 390, 320 og 1280 piksler, lys og mørk modus, axe for tilgjengelighet
   e2e:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
